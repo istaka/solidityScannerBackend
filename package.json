@@ -1,0 +1,27 @@
+{
+  "name": "solidity-scanner-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend with Express, routes, controllers, services, and AI service",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/identity": "^4.13.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.5.2",
+    "mongoose": "^9.1.3",
+    "nodemon": "^3.1.11",
+    "openai": "^6.16.0"
+  }
+}
